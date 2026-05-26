@@ -26,3 +26,11 @@ Use `lms` function in `algorithms.py`.
 ## main_buffer.py
 
 Use `lms_block` function in `algorithms.py`.
+
+## main_rls_aproiri.py
+
+Use `rls_aproiri` function in `algorithms.py`.
+
+## main_kalman.py
+
+Use `kalman_filter` function in `algorithms.py`.
